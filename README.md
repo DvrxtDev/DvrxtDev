@@ -1,15 +1,13 @@
-<div align="center">
 
-  <img src="./assets/banner.gif" width="100%" />
+# dvrxt.
 
-  <br><br>
+computer science student from morocco, based in china.
 
-  <samp>computer science · morocco</samp>
+interested in software, design & the internet.
 
-  <br>
+**currently exploring**  
+web development · ai · digital products
 
-  <sub>
-    <a href="https://x.com/dvrxtdev">twitter</a>
-  </sub>
+---
 
-</div>
+[𝕏 / twitter](https://x.com/dvrxtdev)
