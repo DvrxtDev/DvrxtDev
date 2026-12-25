@@ -11,4 +11,4 @@ web development · ai · cyber security
 
 ---
 
-[𝕏 / twitter](https://x.com/dvrxtdev)
+[𝕏 / twitter](https://x.com/itsDvrxt)
